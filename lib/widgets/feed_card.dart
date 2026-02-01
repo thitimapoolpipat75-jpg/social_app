@@ -247,7 +247,7 @@ class FeedCard extends StatelessWidget {
   /// Return the first media item (map with url/type) or null.
   Map<String, dynamic>? _firstMedia() {
     for (final m in media) {
-      if (m == null) continue;
+      // m can't be null, skipping null check
       final map = Map<String, dynamic>.from(m);
       final raw = (map['url'] as String?)?.trim();
       if (raw == null || raw.isEmpty) continue;

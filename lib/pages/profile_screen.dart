@@ -5,7 +5,6 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
-import '../starter_screens.dart';
 import '../screens/group/create_group_screen.dart';
 import '../screens/page/create_page_screen.dart';
 import '../screens/page/page_feed_screen.dart';

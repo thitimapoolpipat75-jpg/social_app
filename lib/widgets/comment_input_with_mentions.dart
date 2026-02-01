@@ -27,7 +27,7 @@ class _CommentInputWithMentionsState extends State<CommentInputWithMentions> {
   OverlayEntry? _entry;
   bool _showing = false;
   List<_UserLite> _suggestions = [];
-  String _currentQuery = '';
+  // String _currentQuery = '';
   Timer? _debounce;
 
   // แคชรายชื่อที่เราตามอยู่ → จำกัดข้อเสนอเฉพาะคนเหล่านี้

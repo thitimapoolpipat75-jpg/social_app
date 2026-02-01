@@ -67,8 +67,8 @@ Future<void> main() async {
       debugPrint('⚠️ Messaging init error: $e\n$st');
     }
 
-    // ✅ Run app
-    runApp(const StarterAppRoot());
+    // ✅ Run app ตอนนี้เรีกใน Zone เดียวกัน
+    return runApp(const StarterAppRoot());
   }, (error, stack) {
     debugPrint('Startup error: $error\n$stack');
   });

@@ -267,7 +267,7 @@ class _NotifCardState extends State<_NotifCard> {
     final timeAgo = widget.timeAgo;
 
     // แสดงปุ่ม “Follow back” เมื่อเป็นการแจ้งเตือน type=follow และยังไม่ได้ตาม
-    final showFollowBack = _type == 'follow';
+    // final showFollowBack = _type == 'follow';
 
     // การ์ด
     return Card(

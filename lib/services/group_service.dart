@@ -321,7 +321,7 @@ class GroupService {
 
     final snap = await cRef.get();
     if (!snap.exists) return;
-    final data = snap.data() as Map<String, dynamic>?;
+    final data = snap.data();
 
     // เจ้าของคอมเมนต์เท่านั้น (owner กลุ่มลบได้ใน rules อยู่แล้ว ถ้าจะใช้ฝั่ง client เพิ่ม เช็คสิทธิ์ก่อนก็ได้)
     if (data?['authorId'] != uid) {

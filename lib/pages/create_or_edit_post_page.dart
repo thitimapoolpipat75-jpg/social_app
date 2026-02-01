@@ -101,7 +101,7 @@ String _guessType(String url) {
 Future<void> _pickImages() async {
   final picker = ImagePicker();
   final files = await picker.pickMultiImage(maxWidth: 2048, maxHeight: 2048, imageQuality: 95);
-  if (files == null || files.isEmpty) return; // ถ้าไม่เลือกไฟล์
+  if (files.isEmpty) return; // ถ้าไม่เลือกไฟล์
 
   for (final f in files) {
     final raw = await f.readAsBytes();  // อ่านไฟล์เป็น bytes

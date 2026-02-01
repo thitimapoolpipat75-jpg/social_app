@@ -553,7 +553,7 @@ class _PageFeedScreenState extends State<PageFeedScreen> {
         if (item is String) {
           out.add({'url': item, 'type': _typeFromUrl(item)});
         } else if (item is Map) {
-          final map = Map<String, dynamic>.from(item as Map);
+          final map = Map<String, dynamic>.from(item);
           map['type'] ??= _typeFromUrl(map['url'] as String? ?? '');
           out.add(map);
         }

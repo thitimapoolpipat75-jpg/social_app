@@ -19,8 +19,8 @@ class AppColors {
   // Warning: Modern orange
   static const Color warning = Color(0xFFF59E0B);
   
-  // Error: Modern red
-  static const Color error = Color(0xFFEF4444);
+  // Error: Modern softer red
+  static const Color error = Color(0xFFF87171);
   
   // Neutral grays
   static const Color surfaceLight = Color(0xFFFAFAFA);
@@ -80,7 +80,7 @@ ThemeData buildModernTheme() {
     ),
     
     // Enhanced Card styling
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       elevation: 4,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16),

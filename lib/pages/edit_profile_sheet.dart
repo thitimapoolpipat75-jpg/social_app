@@ -141,7 +141,7 @@ class _EditProfileSheetState extends State<EditProfileSheet> {
       if (newName.isNotEmpty && newName != user.displayName) {
         await user.updateDisplayName(newName);
       }
-      if ((avatarUrl ?? '').isNotEmpty && avatarUrl != user.photoURL) {
+      if (avatarUrl.isNotEmpty && avatarUrl != user.photoURL) {
         await user.updatePhotoURL(avatarUrl);
       }
       await user.reload();
@@ -157,8 +157,8 @@ class _EditProfileSheetState extends State<EditProfileSheet> {
         'displayName': displayNameToWrite,
         'displayNameLower': displayNameToWrite.toLowerCase(),
         'bio': newBio,
-        if ((avatarUrl ?? '').isNotEmpty) 'photoURL': avatarUrl,
-        if ((coverUrl ?? '').isNotEmpty) 'coverUrl': coverUrl,
+        if (avatarUrl.isNotEmpty) 'photoURL': avatarUrl,
+        if (coverUrl.isNotEmpty) 'coverUrl': coverUrl,
         'email': user.email,
         'updatedAt': FieldValue.serverTimestamp(),
       };
