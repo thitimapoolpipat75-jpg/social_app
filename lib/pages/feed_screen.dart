@@ -403,7 +403,7 @@ class _CommentsSheetState extends State<CommentsSheet> {
                             ? (c['createdAt'] as Timestamp).toDate()
                             : null;
 
-                        return FutureBuilder<DocumentSnapshot<Map<String, dynamic>>>(
+                        return FutureBuilder<DocumentSnapshot<Map<String, dynamic>>?>(
                           future: (authorId.isEmpty)
                               ? Future.value(null)
                               : FirebaseFirestore.instance
@@ -517,7 +517,8 @@ String _timeAgo(DateTime t) {
   if (weeks < 5) return '${weeks}w';
   return '${t.year}/${t.month.toString().padLeft(2, '0')}/${t.day.toString().padLeft(2, '0')}';
 }
-
+/// Unused functions - Commented out
+/*
 /// เขียนแจ้งเตือนคอมเมนต์
 Future<void> _notifyComment({
   required String postAuthorId,
@@ -533,7 +534,6 @@ Future<void> _notifyComment({
         .doc(postAuthorId)
         .collection('notifications')
         .doc();
-
     await notifRef.set({
       'type': 'comment',
       'fromUid': fromUid,
@@ -734,3 +734,5 @@ Future<void> _notifyMentions({
     }
   }
 }
+*/
+

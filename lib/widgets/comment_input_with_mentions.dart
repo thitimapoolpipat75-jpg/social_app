@@ -310,7 +310,6 @@ class _CommentInputWithMentionsState extends State<CommentInputWithMentions> {
         end++;
       }
       final token = text.substring(start + 1, end); // ไม่รวม '@'
-      _currentQuery = token;
       await _searchUsers(token);
     });
   }

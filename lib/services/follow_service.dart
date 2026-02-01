@@ -27,6 +27,8 @@ class FollowService {
     };
   }
 
+  // Unused: _userLite - commented out
+  /*
   Future<Map<String, String?>> _userLite(String uid) async {
     final doc = await _db.collection('users').doc(uid).get();
     final d = doc.data() ?? {};
@@ -35,6 +37,7 @@ class FollowService {
       'photo': d['photoURL'] as String?,
     };
   }
+  */
 
   Future<void> _notify(
     String targetUid, {
